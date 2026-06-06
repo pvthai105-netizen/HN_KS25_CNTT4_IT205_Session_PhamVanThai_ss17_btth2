@@ -1,3 +1,15 @@
+# Sử dụng key để xác định tiêu chí sắp xếp cho từng sản phẩm.
+# Hàm lambda trả về Tuple (-rating, price).
+# Python so sánh Tuple từ trái sang phải.
+# -rating giúp Rating được sắp xếp giảm dần.
+# price giúp sắp xếp tăng dần khi các Rating bằng nhau.
+# Nhờ đó chương trình thực hiện được sắp xếp đa tiêu chí chỉ với một lần gọi sort().
+# Phân tích cơ chế Accumulator của reduce()
+# reduce() dùng để gộp nhiều giá trị thành một kết quả duy nhất.
+# Biến total đóng vai trò Accumulator (biến tích lũy).
+# Sau mỗi lần cộng, kết quả được lưu vào total và dùng cho lần tính tiếp theo.
+# Với danh sách giá sản phẩm, reduce() lần lượt cộng từng giá trị để tạo ra tổng giá trị kho hàng.
+
 from functools import reduce
 product_list = [
     "P01-Tai Nghe Bluetooth-550000-4.5",
